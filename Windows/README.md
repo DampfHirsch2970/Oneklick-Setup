@@ -6,7 +6,7 @@
 
 ## Schnellstart
 
-Entpacke das Archiv vollständig.
+Lade `Oneklick-Windows.zip` aus dem [neuesten Release](https://github.com/DampfHirsch2970/Oneklick-Setup/releases/latest) herunter und entpacke das Archiv vollständig.
 
 1. Öffne den Ordner **Windows** und starte **Oneklick setup.exe** per Doppelklick mit normalen Benutzerrechten. Die EXE läuft ohne Installation.
 2. Prüfe den vorgeschlagenen OBS-Pfad. Gespeicherte Einträge aus der vorherigen Version erscheinen beim Umstieg zur Kontrolle.
