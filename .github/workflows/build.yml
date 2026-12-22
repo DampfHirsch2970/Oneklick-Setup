@@ -1,0 +1,39 @@
+name: Build
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install ziglang==0.13.0
+      - name: EXE bauen
+        working-directory: Windows/Quelle
+        run: python -m ziglang cc -target x86_64-windows-gnu -Os -s -Wl,--subsystem,windows Oneklick.c Oneklick.rc -luser32 -lshell32 -lgdi32 -lshlwapi -lcomdlg32 -ladvapi32 -o "../Oneklick setup.exe"
+      - name: Paket zusammenstellen
+        run: |
+          mkdir -p paket/Oneklick/docs
+          cp -r Windows paket/Oneklick/
+          cp README.md LICENSE PRIVACY.md paket/Oneklick/
+          cp docs/header-windows.svg paket/Oneklick/docs/
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Oneklick-Windows
+          path: paket
+      - name: Release erstellen
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd paket && zip -r ../Oneklick-Windows.zip Oneklick)
+          gh release create "$GITHUB_REF_NAME" Oneklick-Windows.zip --title "Oneklick $GITHUB_REF_NAME" --generate-notes
