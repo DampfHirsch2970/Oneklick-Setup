@@ -36,4 +36,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           (cd paket && zip -r ../Oneklick-Windows.zip Oneklick)
-          gh release create "$GITHUB_REF_NAME" Oneklick-Windows.zip --title "Oneklick $GITHUB_REF_NAME" --generate-notes
+          gh release view "$GITHUB_REF_NAME" || gh release create "$GITHUB_REF_NAME" --title "Oneklick $GITHUB_REF_NAME"
+          gh release upload "$GITHUB_REF_NAME" Oneklick-Windows.zip --clobber
