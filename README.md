@@ -1,23 +1,66 @@
-# Oneklick
+# 🚀 Oneklick
 
-**Starte dein Streaming-Setup mit einem Klick.** Lege die Reihenfolge deiner Apps fest und öffne auf Wunsch zum Schluss den Twitch-Stream-Manager. Wann du live gehst, entscheidest du selbst.
+**Starte dein Streaming-Setup mit einem Klick.**
 
-## Wähle dein System
+Lege die Reihenfolge deiner Lieblingsprogramme fest und öffne auf Wunsch zum Schluss den Twitch-Stream-Manager. Wann du live gehst, entscheidest du selbst.
 
-- **[Oneklick für Windows](Windows/README.md)**
-- **[Oneklick für Linux](Linux/README.md)**
+**Weniger klicken. Mehr streamen.**
 
-## Code signing policy
+---
 
-**Status:** Die Aufnahme bei der SignPath Foundation ist noch nicht bestätigt. Die aktuelle EXE ist nicht signiert.
+## 📦 Wähle dein System
 
-Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+- 🪟 **[Oneklick für Windows](Windows/README.md)**
+- 🐧 **[Oneklick für Linux](Linux/README.md)**
 
-- **Committers and reviewers:** [DampfHirsch2970](https://github.com/DampfHirsch2970)
-- **Approvers:** [DampfHirsch2970](https://github.com/DampfHirsch2970)
+---
 
-This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. See the [privacy policy](PRIVACY.md).
+## 🔐 Sicherheit und Integrität
 
-## Datenschutz und Lizenz
+Oneklick ist ein unabhängiges Open-Source-Projekt.
+Der vollständige Quellcode ist öffentlich einsehbar.
 
-Oneklick sammelt keine Nutzerdaten. Details stehen in der [Datenschutzerklärung](PRIVACY.md). Die Nutzungsbedingungen stehen in der Datei [LICENSE](LICENSE).
+Die aktuelle Windows-Version verfügt über keine digitale
+Codesignatur. Dadurch kann Windows beim Ausführen der
+Anwendung eine Sicherheitswarnung anzeigen.
+
+Zur Überprüfung der heruntergeladenen Dateien stehen
+SHA-256-Prüfsummen in den GitHub-Releases zur Verfügung.
+
+Wir empfehlen, Oneklick ausschließlich über die offiziellen
+GitHub-Releases herunterzuladen.
+
+---
+
+## 🛡️ Datenschutz
+
+Oneklick sammelt keine Nutzerdaten und übermittelt keine
+Informationen an externe Systeme, sofern dies nicht
+ausdrücklich durch den Nutzer veranlasst wird.
+
+Weitere Informationen findest du in der
+[Datenschutzerklärung](PRIVACY.md).
+
+---
+
+## 🛠️ Entwicklung
+
+- **Entwickler:** [DampfHirsch2970](https://github.com/DampfHirsch2970)
+- **Projektstatus:** Öffentliche Beta
+- **Plattformen:** Windows und Linux
+
+Fehlerberichte, Verbesserungsvorschläge und konstruktives
+Feedback sind jederzeit willkommen.
+
+---
+
+## 📄 Lizenz
+
+Die Lizenzbedingungen findest du in der Datei
+[LICENSE](LICENSE).
+
+---
+
+**Mit ❤️ und einer gesunden Portion Faulheit entwickelt.**
+
+🦌 DampfHirsch2970
