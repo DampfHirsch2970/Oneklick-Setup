@@ -2,7 +2,7 @@
 
 [← Zurück zur Übersicht](../README.md)
 
-![Oneklick für Windows](main/docs/header-windows.svg)
+![Oneklick für Windows](../docs/header-windows.svg)
 
 ## Schnellstart
 
