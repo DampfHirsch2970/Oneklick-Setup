@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="196" viewBox="0 0 1080 196" role="img" aria-label="Oneklick – Stream Overlay Autostart">
+ <defs>
+  <linearGradient id="navy" x2="1" y2=".16"><stop stop-color="#0d1729"/><stop offset="1" stop-color="#173553"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#5addec" opacity=".19"/></pattern>
+ </defs>
+ <rect width="1080" height="196" rx="20" fill="url(#navy)"/>
+ <rect x="562" width="500" height="196" fill="url(#grid)"/>
+ <g transform="translate(48 46)" fill="none" stroke="#5addec" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+ <circle cx="52" cy="52" r="49" stroke-dasharray="214 94" transform="rotate(71 52 52)"/>
+ <path d="M37 24 L84 52 37 80Z" fill="#5addec" stroke="none"/>
+ <path d="M92 88l17 15M100 69l17 4M74 98l4 15" stroke="#ffaf66"/></g>
+ <g font-family="DejaVu Sans, sans-serif">
+ <text x="195" y="101" font-size="76" font-weight="bold" letter-spacing="-3" fill="#f3f8ff">Oneklick</text>
+ <text x="199" y="144" font-size="24" fill="#79e3f0">Stream Overlay Autostart</text>
+ <g transform="translate(733 44)" font-size="17" font-weight="bold">
+ <rect width="291" height="44" rx="9" fill="#101c30"/><circle cx="22" cy="22" r="6" fill="#61dbe9"/><text x="44" y="28" fill="#e1efff">Python · Qt</text>
+ <rect y="60" width="291" height="44" rx="9" fill="#101c30"/><circle cx="22" cy="82" r="6" fill="#ffad64"/><text x="44" y="88" fill="#e1efff">Linux Desktop</text>
+ </g></g>
+</svg>
